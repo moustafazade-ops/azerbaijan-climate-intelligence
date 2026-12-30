@@ -1,0 +1,90 @@
+{
+  "model": "era5_land",
+  "locations": {
+    "Baku": {
+      "latitude": 40.40001,
+      "longitude": 49.90001,
+      "utc_offset_seconds": 14400,
+      "timezone": "Asia/Baku",
+      "timezone_abbreviation": "GMT+4",
+      "elevation": 28.0,
+      "daily_units": {
+        "time": "iso8601",
+        "temperature_2m_min": "°C",
+        "temperature_2m_mean": "°C",
+        "temperature_2m_max": "°C"
+      },
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.4093&longitude=49.8671&start_date=1991-01-01&end_date=2025-12-31&daily=temperature_2m_min%2Ctemperature_2m_mean%2Ctemperature_2m_max&models=era5_land&timezone=Asia%2FBaku&cell_selection=land&temperature_unit=celsius",
+      "requested": [
+        40.4093,
+        49.8671
+      ],
+      "retrieved_utc": "2026-12-30T08:31:29.042816+00:00",
+      "response_sha256": "4ca8bdec3218ad063a5bab73ea8d303b028620e4ea2965c75be01ba4c50bfd75"
+    },
+    "Ganja": {
+      "latitude": 40.699997,
+      "longitude": 46.40001,
+      "utc_offset_seconds": 14400,
+      "timezone": "Asia/Baku",
+      "timezone_abbreviation": "GMT+4",
+      "elevation": 414.0,
+      "daily_units": {
+        "time": "iso8601",
+        "temperature_2m_min": "°C",
+        "temperature_2m_mean": "°C",
+        "temperature_2m_max": "°C"
+      },
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.6828&longitude=46.3606&start_date=1991-01-01&end_date=2025-12-31&daily=temperature_2m_min%2Ctemperature_2m_mean%2Ctemperature_2m_max&models=era5_land&timezone=Asia%2FBaku&cell_selection=land&temperature_unit=celsius",
+      "requested": [
+        40.6828,
+        46.3606
+      ],
+      "retrieved_utc": "2026-12-30T08:31:36.007355+00:00",
+      "response_sha256": "9f1c1caeda6d810017d7c1da368633abff74ed247bc9843d95826cfdeee44d84"
+    },
+    "Sheki": {
+      "latitude": 41.199997,
+      "longitude": 47.199997,
+      "utc_offset_seconds": 14400,
+      "timezone": "Asia/Baku",
+      "timezone_abbreviation": "GMT+4",
+      "elevation": 553.0,
+      "daily_units": {
+        "time": "iso8601",
+        "temperature_2m_min": "°C",
+        "temperature_2m_mean": "°C",
+        "temperature_2m_max": "°C"
+      },
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=41.1919&longitude=47.1706&start_date=1991-01-01&end_date=2025-12-31&daily=temperature_2m_min%2Ctemperature_2m_mean%2Ctemperature_2m_max&models=era5_land&timezone=Asia%2FBaku&cell_selection=land&temperature_unit=celsius",
+      "requested": [
+        41.1919,
+        47.1706
+      ],
+      "retrieved_utc": "2026-12-30T08:31:49.523359+00:00",
+      "response_sha256": "9443c03b23d0da484efac2c9b1025dc425ce5f65fd57a5f44019eea61952a326"
+    },
+    "Lankaran": {
+      "latitude": 38.800003,
+      "longitude": 48.90001,
+      "utc_offset_seconds": 14400,
+      "timezone": "Asia/Baku",
+      "timezone_abbreviation": "GMT+4",
+      "elevation": -18.0,
+      "daily_units": {
+        "time": "iso8601",
+        "temperature_2m_min": "°C",
+        "temperature_2m_mean": "°C",
+        "temperature_2m_max": "°C"
+      },
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.7543&longitude=48.8506&start_date=1991-01-01&end_date=2025-12-31&daily=temperature_2m_min%2Ctemperature_2m_mean%2Ctemperature_2m_max&models=era5_land&timezone=Asia%2FBaku&cell_selection=land&temperature_unit=celsius",
+      "requested": [
+        38.7543,
+        48.8506
+      ],
+      "retrieved_utc": "2026-12-30T08:32:54.867609+00:00",
+      "response_sha256": "96a7c5ba7ab3357af0cef5fcb72d372bb283ea11962ff85757a97c88cd77733b"
+    }
+  },
+  "csv_sha256": "147d5ee9210ad440df81a798726dfef7770ab84955e2e76c21f9d1605f82e84c"
+}

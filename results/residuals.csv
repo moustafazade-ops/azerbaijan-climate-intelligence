@@ -1,0 +1,481 @@
+city,protocol,stage,model,month,bias,mae,n
+Baku,Archive,Test,Persistence,1,0.39806452,2.56451613,155
+Baku,Archive,Test,Persistence,2,0.19219858,3.25177305,141
+Baku,Archive,Test,Persistence,3,-1.22838710,3.53935484,155
+Baku,Archive,Test,Persistence,4,-1.60533333,3.43200000,150
+Baku,Archive,Test,Persistence,5,-0.94193548,3.29935484,155
+Baku,Archive,Test,Persistence,6,-0.97133333,2.74066667,150
+Baku,Archive,Test,Persistence,7,-0.23612903,2.63096774,155
+Baku,Archive,Test,Persistence,8,-0.08000000,2.59870968,155
+Baku,Archive,Test,Persistence,9,1.62333333,3.27133333,150
+Baku,Archive,Test,Persistence,10,0.91870968,2.63096774,155
+Baku,Archive,Test,Persistence,11,0.98666667,2.48666667,150
+Baku,Archive,Test,Persistence,12,0.96580645,2.60709677,155
+Baku,Archive,Test,Climatology,1,-0.82257602,2.05718426,155
+Baku,Archive,Test,Climatology,2,-0.58063244,2.82422748,141
+Baku,Archive,Test,Climatology,3,-0.53013033,2.66083347,155
+Baku,Archive,Test,Climatology,4,-2.45223297,3.09706452,150
+Baku,Archive,Test,Climatology,5,-0.31229969,2.16926951,155
+Baku,Archive,Test,Climatology,6,-1.00189964,2.12612760,150
+Baku,Archive,Test,Climatology,7,-0.49032605,2.00285050,155
+Baku,Archive,Test,Climatology,8,-1.53743323,2.19509677,155
+Baku,Archive,Test,Climatology,9,-0.01149821,2.14385806,150
+Baku,Archive,Test,Climatology,10,-0.22403399,2.18915782,155
+Baku,Archive,Test,Climatology,11,-1.86878853,2.75168602,150
+Baku,Archive,Test,Climatology,12,-1.15873993,2.11646289,155
+Baku,Archive,Test,Ridge,1,0.01127352,1.91422340,155
+Baku,Archive,Test,Ridge,2,0.35016397,2.81795383,141
+Baku,Archive,Test,Ridge,3,0.02563919,2.60905775,155
+Baku,Archive,Test,Ridge,4,-1.22779920,2.59624958,150
+Baku,Archive,Test,Ridge,5,0.61441439,2.30702123,155
+Baku,Archive,Test,Ridge,6,0.03519533,2.02641364,150
+Baku,Archive,Test,Ridge,7,0.66317100,1.95831617,155
+Baku,Archive,Test,Ridge,8,-0.65715222,1.89497706,155
+Baku,Archive,Test,Ridge,9,1.04807228,2.35790795,150
+Baku,Archive,Test,Ridge,10,0.18433447,2.12790628,155
+Baku,Archive,Test,Ridge,11,-0.76911539,2.09476615,150
+Baku,Archive,Test,Ridge,12,0.00355679,1.80702802,155
+Baku,Archive,Test,Random Forest,1,-0.30363744,1.95126975,155
+Baku,Archive,Test,Random Forest,2,0.05034472,2.82354902,141
+Baku,Archive,Test,Random Forest,3,-0.40355592,2.74243653,155
+Baku,Archive,Test,Random Forest,4,-1.72046173,2.83453792,150
+Baku,Archive,Test,Random Forest,5,0.91369774,2.44124618,155
+Baku,Archive,Test,Random Forest,6,-0.01285152,2.07672957,150
+Baku,Archive,Test,Random Forest,7,0.06376849,1.98521591,155
+Baku,Archive,Test,Random Forest,8,-1.35783339,2.07855640,155
+Baku,Archive,Test,Random Forest,9,0.64866429,2.31112257,150
+Baku,Archive,Test,Random Forest,10,0.32663281,2.23687617,155
+Baku,Archive,Test,Random Forest,11,-1.38092172,2.40435383,150
+Baku,Archive,Test,Random Forest,12,-0.39830989,2.21076363,155
+Baku,Archive,Test,Gradient Boosting,1,-0.11960832,1.89306298,155
+Baku,Archive,Test,Gradient Boosting,2,0.01828073,2.83856099,141
+Baku,Archive,Test,Gradient Boosting,3,-0.28724350,2.60138351,155
+Baku,Archive,Test,Gradient Boosting,4,-1.42944089,2.89389630,150
+Baku,Archive,Test,Gradient Boosting,5,0.58058287,2.64829741,155
+Baku,Archive,Test,Gradient Boosting,6,-0.21760619,2.09111169,150
+Baku,Archive,Test,Gradient Boosting,7,-0.09564973,1.94516453,155
+Baku,Archive,Test,Gradient Boosting,8,-1.05848864,2.02678335,155
+Baku,Archive,Test,Gradient Boosting,9,0.17068644,2.22679227,150
+Baku,Archive,Test,Gradient Boosting,10,-0.06537034,2.23631113,155
+Baku,Archive,Test,Gradient Boosting,11,-0.92887220,2.07783846,150
+Baku,Archive,Test,Gradient Boosting,12,-0.07140015,1.98834555,155
+Baku,Same-day proxy,Test,Persistence,1,0.03032258,1.55419355,155
+Baku,Same-day proxy,Test,Persistence,2,0.03617021,2.04751773,141
+Baku,Same-day proxy,Test,Persistence,3,-0.15806452,1.99161290,155
+Baku,Same-day proxy,Test,Persistence,4,-0.22333333,2.00600000,150
+Baku,Same-day proxy,Test,Persistence,5,-0.19354839,2.05548387,155
+Baku,Same-day proxy,Test,Persistence,6,-0.02266667,1.76133333,150
+Baku,Same-day proxy,Test,Persistence,7,-0.13354839,1.70774194,155
+Baku,Same-day proxy,Test,Persistence,8,-0.00451613,1.41612903,155
+Baku,Same-day proxy,Test,Persistence,9,0.27733333,1.59466667,150
+Baku,Same-day proxy,Test,Persistence,10,0.11483871,1.88516129,155
+Baku,Same-day proxy,Test,Persistence,11,0.16000000,1.65733333,150
+Baku,Same-day proxy,Test,Persistence,12,0.12645161,1.52645161,155
+Baku,Same-day proxy,Test,Climatology,1,-0.82228973,2.05646062,155
+Baku,Same-day proxy,Test,Climatology,2,-0.58633220,2.82606768,141
+Baku,Same-day proxy,Test,Climatology,3,-0.53013033,2.66083347,155
+Baku,Same-day proxy,Test,Climatology,4,-2.45223297,3.09706452,150
+Baku,Same-day proxy,Test,Climatology,5,-0.31229969,2.16926951,155
+Baku,Same-day proxy,Test,Climatology,6,-1.00189964,2.12612760,150
+Baku,Same-day proxy,Test,Climatology,7,-0.49032605,2.00285050,155
+Baku,Same-day proxy,Test,Climatology,8,-1.53743323,2.19509677,155
+Baku,Same-day proxy,Test,Climatology,9,-0.01149821,2.14385806,150
+Baku,Same-day proxy,Test,Climatology,10,-0.22403399,2.18915782,155
+Baku,Same-day proxy,Test,Climatology,11,-1.86878853,2.75168602,150
+Baku,Same-day proxy,Test,Climatology,12,-1.15801376,2.11605152,155
+Baku,Same-day proxy,Test,Ridge,1,-0.03264982,1.44202977,155
+Baku,Same-day proxy,Test,Ridge,2,-0.12140542,1.99621008,141
+Baku,Same-day proxy,Test,Ridge,3,-0.02401206,1.98695417,155
+Baku,Same-day proxy,Test,Ridge,4,-0.43095250,1.76950001,150
+Baku,Same-day proxy,Test,Ridge,5,0.16181173,1.87292250,155
+Baku,Same-day proxy,Test,Ridge,6,0.10797441,1.57650558,150
+Baku,Same-day proxy,Test,Ridge,7,0.22861844,1.53159508,155
+Baku,Same-day proxy,Test,Ridge,8,-0.20616247,1.36199354,155
+Baku,Same-day proxy,Test,Ridge,9,0.44551774,1.50368709,150
+Baku,Same-day proxy,Test,Ridge,10,0.04228500,1.68209189,155
+Baku,Same-day proxy,Test,Ridge,11,-0.23709854,1.56589975,150
+Baku,Same-day proxy,Test,Ridge,12,-0.01642796,1.44224652,155
+Baku,Same-day proxy,Test,Random Forest,1,-0.08048883,1.45467414,155
+Baku,Same-day proxy,Test,Random Forest,2,-0.20008462,1.96861931,141
+Baku,Same-day proxy,Test,Random Forest,3,-0.12927534,1.89971929,155
+Baku,Same-day proxy,Test,Random Forest,4,-0.36491652,1.81691182,150
+Baku,Same-day proxy,Test,Random Forest,5,0.25116687,1.89678663,155
+Baku,Same-day proxy,Test,Random Forest,6,-0.01462145,1.60053503,150
+Baku,Same-day proxy,Test,Random Forest,7,0.00674835,1.58397305,155
+Baku,Same-day proxy,Test,Random Forest,8,-0.21791270,1.37167689,155
+Baku,Same-day proxy,Test,Random Forest,9,0.27621066,1.49190968,150
+Baku,Same-day proxy,Test,Random Forest,10,0.09302257,1.70718139,155
+Baku,Same-day proxy,Test,Random Forest,11,-0.48334258,1.65424811,150
+Baku,Same-day proxy,Test,Random Forest,12,-0.14425361,1.42653398,155
+Baku,Same-day proxy,Test,Gradient Boosting,1,0.02599387,1.45179131,155
+Baku,Same-day proxy,Test,Gradient Boosting,2,-0.10835760,1.88776919,141
+Baku,Same-day proxy,Test,Gradient Boosting,3,-0.23861156,1.94361194,155
+Baku,Same-day proxy,Test,Gradient Boosting,4,-0.46345908,1.83489208,150
+Baku,Same-day proxy,Test,Gradient Boosting,5,0.18731949,1.94953222,155
+Baku,Same-day proxy,Test,Gradient Boosting,6,-0.11460985,1.57825870,150
+Baku,Same-day proxy,Test,Gradient Boosting,7,-0.25959371,1.59890382,155
+Baku,Same-day proxy,Test,Gradient Boosting,8,-0.55870423,1.45391819,155
+Baku,Same-day proxy,Test,Gradient Boosting,9,0.25176503,1.54678368,150
+Baku,Same-day proxy,Test,Gradient Boosting,10,-0.03153208,1.76603860,155
+Baku,Same-day proxy,Test,Gradient Boosting,11,-0.38678337,1.65301352,150
+Baku,Same-day proxy,Test,Gradient Boosting,12,-0.08646187,1.39345225,155
+Ganja,Archive,Test,Persistence,1,0.41419355,4.16387097,155
+Ganja,Archive,Test,Persistence,2,-0.28156028,4.59503546,141
+Ganja,Archive,Test,Persistence,3,-1.47354839,4.93419355,155
+Ganja,Archive,Test,Persistence,4,-1.78133333,4.38000000,150
+Ganja,Archive,Test,Persistence,5,-0.68258065,4.20000000,155
+Ganja,Archive,Test,Persistence,6,-0.83133333,3.09400000,150
+Ganja,Archive,Test,Persistence,7,-0.15290323,3.43032258,155
+Ganja,Archive,Test,Persistence,8,-0.14387097,3.26258065,155
+Ganja,Archive,Test,Persistence,9,2.01400000,4.21533333,150
+Ganja,Archive,Test,Persistence,10,0.97741935,3.45870968,155
+Ganja,Archive,Test,Persistence,11,0.93266667,3.62866667,150
+Ganja,Archive,Test,Persistence,12,1.06258065,3.36193548,155
+Ganja,Archive,Test,Climatology,1,-1.35339477,3.03953530,155
+Ganja,Archive,Test,Climatology,2,-1.01373651,4.03209295,141
+Ganja,Archive,Test,Climatology,3,-0.38210419,3.97127529,155
+Ganja,Archive,Test,Climatology,4,-2.81239785,3.88315627,150
+Ganja,Archive,Test,Climatology,5,-0.13894901,2.84640375,155
+Ganja,Archive,Test,Climatology,6,-1.15659857,2.46405233,150
+Ganja,Archive,Test,Climatology,7,-0.66842872,2.78601734,155
+Ganja,Archive,Test,Climatology,8,-1.93807492,3.10516892,155
+Ganja,Archive,Test,Climatology,9,-0.20035484,2.99973978,150
+Ganja,Archive,Test,Climatology,10,-0.04975373,2.67130489,155
+Ganja,Archive,Test,Climatology,11,-2.68182437,3.62780573,150
+Ganja,Archive,Test,Climatology,12,-1.32396020,2.65186600,155
+Ganja,Archive,Test,Ridge,1,-0.18195767,2.93079726,155
+Ganja,Archive,Test,Ridge,2,0.28440647,3.98178505,141
+Ganja,Archive,Test,Ridge,3,0.08664354,3.84585490,155
+Ganja,Archive,Test,Ridge,4,-1.76965850,3.37631732,150
+Ganja,Archive,Test,Ridge,5,1.05396456,3.04600088,155
+Ganja,Archive,Test,Ridge,6,0.02437078,2.33334104,150
+Ganja,Archive,Test,Ridge,7,0.36394445,2.70743327,155
+Ganja,Archive,Test,Ridge,8,-1.03570408,2.54963903,155
+Ganja,Archive,Test,Ridge,9,1.35579460,3.27099918,150
+Ganja,Archive,Test,Ridge,10,0.32174675,2.68530103,155
+Ganja,Archive,Test,Ridge,11,-1.52988524,2.97104364,150
+Ganja,Archive,Test,Ridge,12,-0.21774932,2.35573271,155
+Ganja,Archive,Test,Random Forest,1,-0.46648721,3.01824224,155
+Ganja,Archive,Test,Random Forest,2,-0.00515251,3.81445677,141
+Ganja,Archive,Test,Random Forest,3,0.89073946,4.47754219,155
+Ganja,Archive,Test,Random Forest,4,-3.14218441,4.38233766,150
+Ganja,Archive,Test,Random Forest,5,0.85314414,2.96502018,155
+Ganja,Archive,Test,Random Forest,6,0.49391278,2.59943073,150
+Ganja,Archive,Test,Random Forest,7,0.27848871,2.73648894,155
+Ganja,Archive,Test,Random Forest,8,-1.36003830,2.66352666,155
+Ganja,Archive,Test,Random Forest,9,0.24734358,3.23112797,150
+Ganja,Archive,Test,Random Forest,10,0.12876219,2.75093640,155
+Ganja,Archive,Test,Random Forest,11,-2.08753649,3.26542607,150
+Ganja,Archive,Test,Random Forest,12,-0.57031837,2.64208810,155
+Ganja,Archive,Test,Gradient Boosting,1,-0.12297628,2.93500845,155
+Ganja,Archive,Test,Gradient Boosting,2,-0.33131727,3.99429107,141
+Ganja,Archive,Test,Gradient Boosting,3,0.11454709,3.98299596,155
+Ganja,Archive,Test,Gradient Boosting,4,-1.92631816,3.58229520,150
+Ganja,Archive,Test,Gradient Boosting,5,0.80959222,3.14180278,155
+Ganja,Archive,Test,Gradient Boosting,6,-0.19757287,2.48179936,150
+Ganja,Archive,Test,Gradient Boosting,7,-0.28343985,2.77143935,155
+Ganja,Archive,Test,Gradient Boosting,8,-1.31911146,2.73442381,155
+Ganja,Archive,Test,Gradient Boosting,9,0.29443525,3.00899876,150
+Ganja,Archive,Test,Gradient Boosting,10,0.02704053,2.73791035,155
+Ganja,Archive,Test,Gradient Boosting,11,-1.70677186,3.06421814,150
+Ganja,Archive,Test,Gradient Boosting,12,-0.18096455,2.43182459,155
+Ganja,Same-day proxy,Test,Persistence,1,0.05870968,2.04451613,155
+Ganja,Same-day proxy,Test,Persistence,2,-0.12482270,2.16028369,141
+Ganja,Same-day proxy,Test,Persistence,3,-0.15096774,2.31612903,155
+Ganja,Same-day proxy,Test,Persistence,4,-0.21066667,2.06000000,150
+Ganja,Same-day proxy,Test,Persistence,5,-0.19677419,2.24322581,155
+Ganja,Same-day proxy,Test,Persistence,6,-0.01533333,1.37533333,150
+Ganja,Same-day proxy,Test,Persistence,7,-0.05483871,1.61096774,155
+Ganja,Same-day proxy,Test,Persistence,8,-0.03419355,1.15548387,155
+Ganja,Same-day proxy,Test,Persistence,9,0.35200000,1.66933333,150
+Ganja,Same-day proxy,Test,Persistence,10,0.14967742,1.85032258,155
+Ganja,Same-day proxy,Test,Persistence,11,0.10466667,2.17933333,150
+Ganja,Same-day proxy,Test,Persistence,12,0.12193548,1.92193548,155
+Ganja,Same-day proxy,Test,Climatology,1,-1.35298569,3.03683813,155
+Ganja,Same-day proxy,Test,Climatology,2,-1.02418289,4.03383951,141
+Ganja,Same-day proxy,Test,Climatology,3,-0.38210419,3.97127529,155
+Ganja,Same-day proxy,Test,Climatology,4,-2.81239785,3.88315627,150
+Ganja,Same-day proxy,Test,Climatology,5,-0.13894901,2.84640375,155
+Ganja,Same-day proxy,Test,Climatology,6,-1.15659857,2.46405233,150
+Ganja,Same-day proxy,Test,Climatology,7,-0.66842872,2.78601734,155
+Ganja,Same-day proxy,Test,Climatology,8,-1.93807492,3.10516892,155
+Ganja,Same-day proxy,Test,Climatology,9,-0.20035484,2.99973978,150
+Ganja,Same-day proxy,Test,Climatology,10,-0.04975373,2.67130489,155
+Ganja,Same-day proxy,Test,Climatology,11,-2.68182437,3.62780573,150
+Ganja,Same-day proxy,Test,Climatology,12,-1.32016924,2.65063167,155
+Ganja,Same-day proxy,Test,Ridge,1,-0.02589183,1.89041472,155
+Ganja,Same-day proxy,Test,Ridge,2,0.03915893,2.16568859,141
+Ganja,Same-day proxy,Test,Ridge,3,0.03475036,2.41028208,155
+Ganja,Same-day proxy,Test,Ridge,4,-0.49145192,1.98087021,150
+Ganja,Same-day proxy,Test,Ridge,5,0.24830724,2.01673396,155
+Ganja,Same-day proxy,Test,Ridge,6,0.09176658,1.33214833,150
+Ganja,Same-day proxy,Test,Ridge,7,0.08812893,1.46031278,155
+Ganja,Same-day proxy,Test,Ridge,8,-0.30347707,1.18714624,155
+Ganja,Same-day proxy,Test,Ridge,9,0.46165942,1.60279484,150
+Ganja,Same-day proxy,Test,Ridge,10,0.05417032,1.76516209,155
+Ganja,Same-day proxy,Test,Ridge,11,-0.44131646,2.08675415,150
+Ganja,Same-day proxy,Test,Ridge,12,-0.07480631,1.72821789,155
+Ganja,Same-day proxy,Test,Random Forest,1,-0.09849366,1.87659346,155
+Ganja,Same-day proxy,Test,Random Forest,2,-0.14444127,2.28559871,141
+Ganja,Same-day proxy,Test,Random Forest,3,-0.05720740,2.49343054,155
+Ganja,Same-day proxy,Test,Random Forest,4,-0.54729945,2.07941456,150
+Ganja,Same-day proxy,Test,Random Forest,5,0.12884140,2.04371574,155
+Ganja,Same-day proxy,Test,Random Forest,6,-0.08036928,1.32349557,150
+Ganja,Same-day proxy,Test,Random Forest,7,-0.12561395,1.46651129,155
+Ganja,Same-day proxy,Test,Random Forest,8,-0.38759839,1.16344598,155
+Ganja,Same-day proxy,Test,Random Forest,9,0.22242707,1.55991958,150
+Ganja,Same-day proxy,Test,Random Forest,10,0.05663223,1.82583731,155
+Ganja,Same-day proxy,Test,Random Forest,11,-0.67331700,2.16302543,150
+Ganja,Same-day proxy,Test,Random Forest,12,-0.09566886,1.74058915,155
+Ganja,Same-day proxy,Test,Gradient Boosting,1,0.02447468,1.89150620,155
+Ganja,Same-day proxy,Test,Gradient Boosting,2,-0.10152659,2.27338116,141
+Ganja,Same-day proxy,Test,Gradient Boosting,3,-0.09872738,2.46209599,155
+Ganja,Same-day proxy,Test,Gradient Boosting,4,-0.49856113,2.08478872,150
+Ganja,Same-day proxy,Test,Gradient Boosting,5,0.26358767,2.04726430,155
+Ganja,Same-day proxy,Test,Gradient Boosting,6,-0.11506014,1.40226008,150
+Ganja,Same-day proxy,Test,Gradient Boosting,7,-0.28666730,1.57993506,155
+Ganja,Same-day proxy,Test,Gradient Boosting,8,-0.60543984,1.30146481,155
+Ganja,Same-day proxy,Test,Gradient Boosting,9,0.25794823,1.60855644,150
+Ganja,Same-day proxy,Test,Gradient Boosting,10,-0.07485819,1.85575134,155
+Ganja,Same-day proxy,Test,Gradient Boosting,11,-0.75762925,2.20906672,150
+Ganja,Same-day proxy,Test,Gradient Boosting,12,0.00083751,1.74287948,155
+Lankaran,Archive,Test,Persistence,1,0.41161290,2.50580645,155
+Lankaran,Archive,Test,Persistence,2,0.06808511,3.09929078,141
+Lankaran,Archive,Test,Persistence,3,-1.19290323,3.36580645,155
+Lankaran,Archive,Test,Persistence,4,-1.38000000,3.57200000,150
+Lankaran,Archive,Test,Persistence,5,-0.90967742,3.05032258,155
+Lankaran,Archive,Test,Persistence,6,-0.90933333,2.27466667,150
+Lankaran,Archive,Test,Persistence,7,-0.04774194,2.18709677,155
+Lankaran,Archive,Test,Persistence,8,-0.10387097,1.93225806,155
+Lankaran,Archive,Test,Persistence,9,1.26266667,2.46000000,150
+Lankaran,Archive,Test,Persistence,10,0.88903226,2.36258065,155
+Lankaran,Archive,Test,Persistence,11,0.82533333,2.22666667,150
+Lankaran,Archive,Test,Persistence,12,1.03096774,2.27741935,155
+Lankaran,Archive,Test,Climatology,1,-0.68192440,1.86979076,155
+Lankaran,Archive,Test,Climatology,2,-0.57741428,2.54342900,141
+Lankaran,Archive,Test,Climatology,3,-0.53562706,2.57172953,155
+Lankaran,Archive,Test,Climatology,4,-2.09493190,2.72878566,150
+Lankaran,Archive,Test,Climatology,5,0.12010059,2.05067569,155
+Lankaran,Archive,Test,Climatology,6,-0.69260215,1.60081720,150
+Lankaran,Archive,Test,Climatology,7,-0.22503989,1.56792438,155
+Lankaran,Archive,Test,Climatology,8,-1.11344780,1.67477003,155
+Lankaran,Archive,Test,Climatology,9,-0.22627240,1.69432688,150
+Lankaran,Archive,Test,Climatology,10,-0.08175512,1.89312244,155
+Lankaran,Archive,Test,Climatology,11,-1.66611470,2.51670968,150
+Lankaran,Archive,Test,Climatology,12,-0.95962659,1.80240580,155
+Lankaran,Archive,Test,Ridge,1,0.04253435,1.77650514,155
+Lankaran,Archive,Test,Ridge,2,0.32500995,2.59841122,141
+Lankaran,Archive,Test,Ridge,3,-0.01133185,2.60350600,155
+Lankaran,Archive,Test,Ridge,4,-0.94641831,2.31335372,150
+Lankaran,Archive,Test,Ridge,5,1.00398725,2.37380531,155
+Lankaran,Archive,Test,Ridge,6,0.16724200,1.61355631,150
+Lankaran,Archive,Test,Ridge,7,0.74120371,1.63643760,155
+Lankaran,Archive,Test,Ridge,8,-0.36700366,1.35936580,155
+Lankaran,Archive,Test,Ridge,9,0.82250555,1.81119808,150
+Lankaran,Archive,Test,Ridge,10,0.30455187,1.84757675,155
+Lankaran,Archive,Test,Ridge,11,-0.66150302,1.82708756,150
+Lankaran,Archive,Test,Ridge,12,0.20279347,1.51955675,155
+Lankaran,Archive,Test,Random Forest,1,0.07240677,1.91124580,155
+Lankaran,Archive,Test,Random Forest,2,0.43815707,2.60768037,141
+Lankaran,Archive,Test,Random Forest,3,-0.04225057,2.77806008,155
+Lankaran,Archive,Test,Random Forest,4,-1.75565771,2.69095457,150
+Lankaran,Archive,Test,Random Forest,5,1.18527948,2.48855890,155
+Lankaran,Archive,Test,Random Forest,6,0.97507450,1.97983787,150
+Lankaran,Archive,Test,Random Forest,7,0.36441650,1.57309504,155
+Lankaran,Archive,Test,Random Forest,8,-1.15759679,1.79267794,155
+Lankaran,Archive,Test,Random Forest,9,0.16691685,1.87962935,150
+Lankaran,Archive,Test,Random Forest,10,0.42602088,1.84074713,155
+Lankaran,Archive,Test,Random Forest,11,-1.29157708,2.04529506,150
+Lankaran,Archive,Test,Random Forest,12,-0.13214965,1.91354247,155
+Lankaran,Archive,Test,Gradient Boosting,1,-0.05265432,1.81666558,155
+Lankaran,Archive,Test,Gradient Boosting,2,-0.00831818,2.62692230,141
+Lankaran,Archive,Test,Gradient Boosting,3,-0.20557899,2.59586632,155
+Lankaran,Archive,Test,Gradient Boosting,4,-1.20616995,2.52967079,150
+Lankaran,Archive,Test,Gradient Boosting,5,0.74877491,2.61151026,155
+Lankaran,Archive,Test,Gradient Boosting,6,0.04312843,1.70125686,150
+Lankaran,Archive,Test,Gradient Boosting,7,0.03871008,1.57120136,155
+Lankaran,Archive,Test,Gradient Boosting,8,-0.84022335,1.51273605,155
+Lankaran,Archive,Test,Gradient Boosting,9,-0.06996445,1.77899506,150
+Lankaran,Archive,Test,Gradient Boosting,10,-0.01540061,1.91415592,155
+Lankaran,Archive,Test,Gradient Boosting,11,-0.90476271,1.79792627,150
+Lankaran,Archive,Test,Gradient Boosting,12,-0.00572016,1.71235304,155
+Lankaran,Same-day proxy,Test,Persistence,1,0.03354839,1.40129032,155
+Lankaran,Same-day proxy,Test,Persistence,2,-0.02411348,1.53617021,141
+Lankaran,Same-day proxy,Test,Persistence,3,-0.16580645,1.74774194,155
+Lankaran,Same-day proxy,Test,Persistence,4,-0.13533333,1.68600000,150
+Lankaran,Same-day proxy,Test,Persistence,5,-0.21032258,1.55612903,155
+Lankaran,Same-day proxy,Test,Persistence,6,-0.05000000,1.21400000,150
+Lankaran,Same-day proxy,Test,Persistence,7,-0.02903226,1.12064516,155
+Lankaran,Same-day proxy,Test,Persistence,8,-0.01806452,0.92387097,155
+Lankaran,Same-day proxy,Test,Persistence,9,0.21800000,1.09000000,150
+Lankaran,Same-day proxy,Test,Persistence,10,0.14129032,1.34387097,155
+Lankaran,Same-day proxy,Test,Persistence,11,0.11133333,1.25800000,150
+Lankaran,Same-day proxy,Test,Persistence,12,0.12322581,1.10645161,155
+Lankaran,Same-day proxy,Test,Climatology,1,-0.68537643,1.87040462,155
+Lankaran,Same-day proxy,Test,Climatology,2,-0.58207400,2.54457180,141
+Lankaran,Same-day proxy,Test,Climatology,3,-0.53562706,2.57172953,155
+Lankaran,Same-day proxy,Test,Climatology,4,-2.09493190,2.72878566,150
+Lankaran,Same-day proxy,Test,Climatology,5,0.12010059,2.05067569,155
+Lankaran,Same-day proxy,Test,Climatology,6,-0.69260215,1.60081720,150
+Lankaran,Same-day proxy,Test,Climatology,7,-0.22503989,1.56792438,155
+Lankaran,Same-day proxy,Test,Climatology,8,-1.11344780,1.67477003,155
+Lankaran,Same-day proxy,Test,Climatology,9,-0.22627240,1.69432688,150
+Lankaran,Same-day proxy,Test,Climatology,10,-0.08175512,1.89312244,155
+Lankaran,Same-day proxy,Test,Climatology,11,-1.66611470,2.51670968,150
+Lankaran,Same-day proxy,Test,Climatology,12,-0.96454000,1.80348955,155
+Lankaran,Same-day proxy,Test,Ridge,1,-0.18733812,1.22560109,155
+Lankaran,Same-day proxy,Test,Ridge,2,-0.10543319,1.41664242,141
+Lankaran,Same-day proxy,Test,Ridge,3,-0.06959724,1.53180308,155
+Lankaran,Same-day proxy,Test,Ridge,4,-0.21948240,1.35901598,150
+Lankaran,Same-day proxy,Test,Ridge,5,0.22675949,1.28780106,155
+Lankaran,Same-day proxy,Test,Ridge,6,0.07706323,1.01496426,150
+Lankaran,Same-day proxy,Test,Ridge,7,0.15017368,0.96432319,155
+Lankaran,Same-day proxy,Test,Ridge,8,-0.16981758,0.85127939,155
+Lankaran,Same-day proxy,Test,Ridge,9,0.16223627,0.88201378,150
+Lankaran,Same-day proxy,Test,Ridge,10,0.05075545,1.13770701,155
+Lankaran,Same-day proxy,Test,Ridge,11,-0.21076573,1.10839951,150
+Lankaran,Same-day proxy,Test,Ridge,12,-0.02585761,1.02289837,155
+Lankaran,Same-day proxy,Test,Random Forest,1,-0.15092951,1.17702772,155
+Lankaran,Same-day proxy,Test,Random Forest,2,-0.07715602,1.43555155,141
+Lankaran,Same-day proxy,Test,Random Forest,3,-0.02031058,1.45526866,155
+Lankaran,Same-day proxy,Test,Random Forest,4,-0.09497450,1.34145339,150
+Lankaran,Same-day proxy,Test,Random Forest,5,0.19577907,1.24671553,155
+Lankaran,Same-day proxy,Test,Random Forest,6,0.11146775,1.01685432,150
+Lankaran,Same-day proxy,Test,Random Forest,7,0.10171102,1.00488125,155
+Lankaran,Same-day proxy,Test,Random Forest,8,-0.11253673,0.82894503,155
+Lankaran,Same-day proxy,Test,Random Forest,9,0.12530640,0.83045064,150
+Lankaran,Same-day proxy,Test,Random Forest,10,0.07863701,1.05717844,155
+Lankaran,Same-day proxy,Test,Random Forest,11,-0.26817533,1.06761813,150
+Lankaran,Same-day proxy,Test,Random Forest,12,-0.14183640,0.96169102,155
+Lankaran,Same-day proxy,Test,Gradient Boosting,1,-0.15249426,1.22703405,155
+Lankaran,Same-day proxy,Test,Gradient Boosting,2,-0.12900888,1.42442089,141
+Lankaran,Same-day proxy,Test,Gradient Boosting,3,-0.17074237,1.50845613,155
+Lankaran,Same-day proxy,Test,Gradient Boosting,4,-0.20669540,1.37880811,150
+Lankaran,Same-day proxy,Test,Gradient Boosting,5,0.15526765,1.30840327,155
+Lankaran,Same-day proxy,Test,Gradient Boosting,6,-0.08571392,1.03086760,150
+Lankaran,Same-day proxy,Test,Gradient Boosting,7,-0.09557912,0.98534971,155
+Lankaran,Same-day proxy,Test,Gradient Boosting,8,-0.32259533,0.88197470,155
+Lankaran,Same-day proxy,Test,Gradient Boosting,9,0.03217984,0.93585480,150
+Lankaran,Same-day proxy,Test,Gradient Boosting,10,0.02207499,1.14895544,155
+Lankaran,Same-day proxy,Test,Gradient Boosting,11,-0.25879139,1.12241972,150
+Lankaran,Same-day proxy,Test,Gradient Boosting,12,-0.01934999,0.98559646,155
+Sheki,Archive,Test,Persistence,1,0.41806452,4.70322581,155
+Sheki,Archive,Test,Persistence,2,0.13333333,4.66666667,141
+Sheki,Archive,Test,Persistence,3,-1.73419355,5.40516129,155
+Sheki,Archive,Test,Persistence,4,-1.97066667,4.83200000,150
+Sheki,Archive,Test,Persistence,5,-0.60000000,4.33032258,155
+Sheki,Archive,Test,Persistence,6,-0.93400000,3.54466667,150
+Sheki,Archive,Test,Persistence,7,0.00322581,3.60838710,155
+Sheki,Archive,Test,Persistence,8,-0.17548387,3.38580645,155
+Sheki,Archive,Test,Persistence,9,1.98200000,4.27133333,150
+Sheki,Archive,Test,Persistence,10,0.95290323,3.76580645,155
+Sheki,Archive,Test,Persistence,11,0.89333333,3.98933333,150
+Sheki,Archive,Test,Persistence,12,1.12322581,3.76580645,155
+Sheki,Archive,Test,Climatology,1,-1.84564957,3.50137666,155
+Sheki,Archive,Test,Climatology,2,-0.79770296,4.29311022,141
+Sheki,Archive,Test,Climatology,3,-0.43457963,4.49986867,155
+Sheki,Archive,Test,Climatology,4,-3.17323297,4.25613763,150
+Sheki,Archive,Test,Climatology,5,-0.02947624,3.03255359,155
+Sheki,Archive,Test,Climatology,6,-1.01853047,2.66900358,150
+Sheki,Archive,Test,Climatology,7,-0.29786334,2.74139993,155
+Sheki,Archive,Test,Climatology,8,-1.80337149,3.04100173,155
+Sheki,Archive,Test,Climatology,9,0.05605018,3.21598566,150
+Sheki,Archive,Test,Climatology,10,-0.00080472,3.02310510,155
+Sheki,Archive,Test,Climatology,11,-2.92372760,4.06987384,150
+Sheki,Archive,Test,Climatology,12,-1.60629677,3.00937883,155
+Sheki,Archive,Test,Ridge,1,-0.36503914,3.32343395,155
+Sheki,Archive,Test,Ridge,2,0.89979258,4.41160647,141
+Sheki,Archive,Test,Ridge,3,0.34272981,4.37289154,155
+Sheki,Archive,Test,Ridge,4,-1.92412121,3.64662023,150
+Sheki,Archive,Test,Ridge,5,1.48558529,3.30095793,155
+Sheki,Archive,Test,Ridge,6,0.38002473,2.58188603,150
+Sheki,Archive,Test,Ridge,7,0.91688760,2.82782255,155
+Sheki,Archive,Test,Ridge,8,-0.74243668,2.55084009,155
+Sheki,Archive,Test,Ridge,9,1.68168256,3.46859534,150
+Sheki,Archive,Test,Ridge,10,0.61153505,2.97052399,155
+Sheki,Archive,Test,Ridge,11,-1.41951028,3.31955156,150
+Sheki,Archive,Test,Ridge,12,-0.18170466,2.68341975,155
+Sheki,Archive,Test,Random Forest,1,-0.73730715,3.40205894,155
+Sheki,Archive,Test,Random Forest,2,0.62696529,4.33225446,141
+Sheki,Archive,Test,Random Forest,3,0.57890400,4.73547811,155
+Sheki,Archive,Test,Random Forest,4,-3.67128320,4.77594422,150
+Sheki,Archive,Test,Random Forest,5,1.29949068,3.26177371,155
+Sheki,Archive,Test,Random Forest,6,0.47487551,2.80605193,150
+Sheki,Archive,Test,Random Forest,7,0.80802512,2.82560080,155
+Sheki,Archive,Test,Random Forest,8,-1.49176610,2.91066353,155
+Sheki,Archive,Test,Random Forest,9,0.43894531,3.47623734,150
+Sheki,Archive,Test,Random Forest,10,0.63754736,3.13231969,155
+Sheki,Archive,Test,Random Forest,11,-2.17804652,3.78644213,150
+Sheki,Archive,Test,Random Forest,12,-0.60075844,2.97734953,155
+Sheki,Archive,Test,Gradient Boosting,1,-0.43161040,3.35222396,155
+Sheki,Archive,Test,Gradient Boosting,2,0.03512193,4.30947336,141
+Sheki,Archive,Test,Gradient Boosting,3,0.08206120,4.47950116,155
+Sheki,Archive,Test,Gradient Boosting,4,-2.18677259,3.91660821,150
+Sheki,Archive,Test,Gradient Boosting,5,1.14245189,3.30185935,155
+Sheki,Archive,Test,Gradient Boosting,6,0.05510395,2.80191456,150
+Sheki,Archive,Test,Gradient Boosting,7,0.18696036,2.84764301,155
+Sheki,Archive,Test,Gradient Boosting,8,-1.03105448,2.67082202,155
+Sheki,Archive,Test,Gradient Boosting,9,0.73834468,3.18412446,150
+Sheki,Archive,Test,Gradient Boosting,10,0.13797240,3.06686571,155
+Sheki,Archive,Test,Gradient Boosting,11,-1.87911105,3.47756948,150
+Sheki,Archive,Test,Gradient Boosting,12,-0.18202344,2.79883696,155
+Sheki,Same-day proxy,Test,Persistence,1,0.05741935,2.24064516,155
+Sheki,Same-day proxy,Test,Persistence,2,-0.06382979,2.19858156,141
+Sheki,Same-day proxy,Test,Persistence,3,-0.19290323,2.45096774,155
+Sheki,Same-day proxy,Test,Persistence,4,-0.21600000,2.27333333,150
+Sheki,Same-day proxy,Test,Persistence,5,-0.20129032,2.36000000,155
+Sheki,Same-day proxy,Test,Persistence,6,-0.01533333,1.48466667,150
+Sheki,Same-day proxy,Test,Persistence,7,-0.04129032,1.77806452,155
+Sheki,Same-day proxy,Test,Persistence,8,-0.03161290,1.19161290,155
+Sheki,Same-day proxy,Test,Persistence,9,0.34666667,1.78000000,150
+Sheki,Same-day proxy,Test,Persistence,10,0.12774194,2.16645161,155
+Sheki,Same-day proxy,Test,Persistence,11,0.11733333,2.37733333,150
+Sheki,Same-day proxy,Test,Persistence,12,0.11225806,2.21935484,155
+Sheki,Same-day proxy,Test,Climatology,1,-1.84349425,3.49732566,155
+Sheki,Same-day proxy,Test,Climatology,2,-0.80906613,4.29486139,141
+Sheki,Same-day proxy,Test,Climatology,3,-0.43457963,4.49986867,155
+Sheki,Same-day proxy,Test,Climatology,4,-3.17323297,4.25613763,150
+Sheki,Same-day proxy,Test,Climatology,5,-0.02947624,3.03255359,155
+Sheki,Same-day proxy,Test,Climatology,6,-1.01853047,2.66900358,150
+Sheki,Same-day proxy,Test,Climatology,7,-0.29786334,2.74139993,155
+Sheki,Same-day proxy,Test,Climatology,8,-1.80337149,3.04100173,155
+Sheki,Same-day proxy,Test,Climatology,9,0.05605018,3.21598566,150
+Sheki,Same-day proxy,Test,Climatology,10,-0.00080472,3.02310510,155
+Sheki,Same-day proxy,Test,Climatology,11,-2.92372760,4.06987384,150
+Sheki,Same-day proxy,Test,Climatology,12,-1.59953825,3.00695254,155
+Sheki,Same-day proxy,Test,Ridge,1,-0.05586838,2.09617295,155
+Sheki,Same-day proxy,Test,Ridge,2,0.26490210,2.24901158,141
+Sheki,Same-day proxy,Test,Ridge,3,0.11029505,2.53664196,155
+Sheki,Same-day proxy,Test,Ridge,4,-0.52638963,2.22266015,150
+Sheki,Same-day proxy,Test,Ridge,5,0.35915997,2.07804135,155
+Sheki,Same-day proxy,Test,Ridge,6,0.18434040,1.40280490,150
+Sheki,Same-day proxy,Test,Ridge,7,0.23363876,1.53554200,155
+Sheki,Same-day proxy,Test,Ridge,8,-0.21458136,1.20438672,155
+Sheki,Same-day proxy,Test,Ridge,9,0.55026622,1.58619677,150
+Sheki,Same-day proxy,Test,Ridge,10,0.08914728,2.09597617,155
+Sheki,Same-day proxy,Test,Ridge,11,-0.40541678,2.26154517,150
+Sheki,Same-day proxy,Test,Ridge,12,-0.09211007,2.03951669,155
+Sheki,Same-day proxy,Test,Random Forest,1,-0.17074090,2.12321481,155
+Sheki,Same-day proxy,Test,Random Forest,2,-0.02202067,2.33821093,141
+Sheki,Same-day proxy,Test,Random Forest,3,0.02112158,2.59481419,155
+Sheki,Same-day proxy,Test,Random Forest,4,-0.71287013,2.32470816,150
+Sheki,Same-day proxy,Test,Random Forest,5,0.17769125,2.11093433,155
+Sheki,Same-day proxy,Test,Random Forest,6,-0.07527453,1.43045331,150
+Sheki,Same-day proxy,Test,Random Forest,7,-0.09223014,1.58717969,155
+Sheki,Same-day proxy,Test,Random Forest,8,-0.29326407,1.17734909,155
+Sheki,Same-day proxy,Test,Random Forest,9,0.31159944,1.64251313,150
+Sheki,Same-day proxy,Test,Random Forest,10,0.03102790,2.14131250,155
+Sheki,Same-day proxy,Test,Random Forest,11,-0.73184614,2.35555553,150
+Sheki,Same-day proxy,Test,Random Forest,12,-0.17021021,2.07990303,155
+Sheki,Same-day proxy,Test,Gradient Boosting,1,-0.06126356,2.15723894,155
+Sheki,Same-day proxy,Test,Gradient Boosting,2,-0.01792884,2.30457948,141
+Sheki,Same-day proxy,Test,Gradient Boosting,3,-0.16831008,2.54953618,155
+Sheki,Same-day proxy,Test,Gradient Boosting,4,-0.59520071,2.32186005,150
+Sheki,Same-day proxy,Test,Gradient Boosting,5,0.30495659,2.18515181,155
+Sheki,Same-day proxy,Test,Gradient Boosting,6,-0.10422128,1.49013894,150
+Sheki,Same-day proxy,Test,Gradient Boosting,7,-0.24742129,1.73777096,155
+Sheki,Same-day proxy,Test,Gradient Boosting,8,-0.56530909,1.35089216,155
+Sheki,Same-day proxy,Test,Gradient Boosting,9,0.35736166,1.72310267,150
+Sheki,Same-day proxy,Test,Gradient Boosting,10,-0.09936691,2.09756065,155
+Sheki,Same-day proxy,Test,Gradient Boosting,11,-0.73284826,2.43088079,150
+Sheki,Same-day proxy,Test,Gradient Boosting,12,-0.07024336,2.04369844,155

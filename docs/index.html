@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore ERA5-Land temperatures, heat extremes and next-day forecasts at four locations across Azerbaijan from 1991 through 2025.">
+<title>Azerbaijan Climate Intelligence</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="data.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<div class="name">Azerbaijan <span>Climate Intelligence</span></div>
+<nav><a href="#overview">Overview</a><a href="#regions">Regions</a><a href="#models">Models</a><a href="#methods">Methods</a></nav>
+<a class="source" href="https://github.com/moustafazade-ops/azerbaijan-climate-intelligence">GitHub ↗</a>
+</div></header>
+<main>
+<section class="cover">
+<div class="wrap intro">
+<div class="summary">
+<div class="eyebrow">ERA5-Land reanalysis &nbsp; / &nbsp; 1991–2025</div>
+<h1><label><span id="place">Baku</span><svg width="23" height="14" viewBox="0 0 23 14" aria-hidden="true"><path d="M1 1L11.5 12L22 1" fill="none" stroke="currentColor" stroke-width="2"/></svg><select id="city" aria-label="City"><option>Baku</option><option>Ganja</option><option>Sheki</option><option>Lankaran</option></select></label></h1>
+<div id="position"></div>
+<div id="numbers" aria-live="polite"></div>
+<p id="story"></p>
+</div>
+<div class="map" aria-label="City selection on a terrain map of Azerbaijan">
+<img src="relief.webp" alt="Shaded relief of Azerbaijan and the Caspian coast" width="1800" height="1020">
+<em>Caspian<br>Sea</em>
+<button style="left:70.33%;top:45%">Baku</button>
+<button style="left:36.67%;top:38.92%">Ganja</button>
+<button style="left:44.44%;top:27.45%">Sheki</button>
+<button style="left:60.56%;top:81.47%">Lankaran</button>
+</div>
+</div>
+</section>
+<div class="wrap">
+<section id="overview">
+<div class="top"><h2>Temperature history</h2>
+<div class="tools"><div class="switch" id="metric"><button aria-pressed="true">Mean</button><button>Anomaly</button><button>Heat days</button></div>
+<select id="period" aria-label="Period"><option value="Annual">Annual</option><option value="DJF">Winter · DJF</option><option value="MAM">Spring · MAM</option><option value="JJA">Summer · JJA</option><option value="SON">Autumn · SON</option></select></div></div>
+<div class="legend" id="key"></div>
+<div id="plot" tabindex="0" role="group" aria-label="Temperature series. Use left and right arrows to explore years."></div>
+<div class="below"><span id="note"></span><button id="csv">Download CSV ↓</button></div>
+</section>
+<section hidden id="regions">
+<div class="top"><h2>Regional comparison</h2><select id="regional" aria-label="Compare"><option>Annual mean</option><option>Monthly mean</option><option>Annual anomaly</option></select></div>
+<div class="legend" id="cities"></div><div id="regionalPlot" tabindex="0" role="group" aria-label="City comparison. Use arrow keys to inspect dates."></div>
+<h3>Days per year at or above 35°C</h3><div id="heat"></div>
+<p>Each column divides the number of threshold days by the years sampled. Lankaran had the highest long-term mean, yet its grid point never reached 35°C. Sheki reached that threshold most often.</p>
+</section>
+<section hidden id="models">
+<div class="top"><h2>Next-day maximum</h2><div class="tools"><select id="scope" aria-label="Forecast location"><option>Pooled</option><option>Selected city</option></select><select id="protocol" aria-label="Availability assumption"><option>Archive</option><option>Same-day proxy</option></select><select id="stage" aria-label="Evaluation period"><option value="Test">Test · 2021–25</option><option value="Validation">Validation · 2016–20</option></select></div></div>
+<p id="assumption"></p><div id="scores"></div><p id="verdict"></p>
+<div id="diagnostics"><h3 id="diag"></h3><div class="pair"><div><h4>Monthly mean error (°C)</h4><div id="errors" tabindex="0" role="group" aria-label="Monthly forecast error"></div></div><div><h4>Permutation importance · Δ MAE (°C)</h4><div id="weights"></div></div></div><p>Positive error means overprediction. Importance measures how much test MAE increases when one input is shuffled. Correlated inputs share information.</p></div>
+</section>
+<section hidden id="methods">
+<h2>Methods and limits</h2>
+<div class="reading">
+<article><h3>What the map represents</h3><p>Each marker is a requested city coordinate. Open-Meteo selected a land cell on the 0.1° ERA5-Land grid (roughly 11 km) and applied its default elevation adjustment. The daily minimum, mean and maximum describe modeled air temperature two metres above ground, using Asia/Baku dates. Direct station measurements may differ.</p><p>The four points cannot represent all of Azerbaijan. Terrain, coastal effects and urban heat can vary within a grid cell. Shading shows topography only.</p></article>
+<article><h3>Trends and heat</h3><p>Linear slopes describe change per decade. Approximate 95% intervals use Newey–West errors with three lags. The slopes alone cannot identify causes. Anomalies subtract each city’s 1991–2020 average for the same period. December belongs to the following winter, leaving 29 full reference winters.</p><p>Heat days count daily maxima ≥35°C. The fixed threshold describes temperature alone. Consecutive days count separately.</p></article>
+<article><h3>Forecast timing</h3><p>At the end of day t, predict the maximum for t+1. ERA5-Land has a nominal five-day publication delay. Archive inputs stop at t−6. The same-day sensitivity analysis assumes access through t. Neither reconstructs historical release vintages.</p><p>Persistence repeats the latest available maximum. Climatology averages training maxima within 15 calendar days of the target date across years. City models use lagged temperatures, rolling summaries, seasonal harmonics and year.</p></article>
+<article><h3>Evaluation</h3><p>Models train on 1991–2015, validate on 2016–2020 and refit before testing on 2021–2025. Fit labels follow the same availability cutoff. Lower MAE and RMSE indicate smaller errors. Higher R² indicates more variation explained, including the seasonal cycle.</p><p><a href="https://github.com/moustafazade-ops/azerbaijan-climate-intelligence/blob/main/analysis.ipynb">Executed notebook ↗</a>　<a href="https://github.com/moustafazade-ops/azerbaijan-climate-intelligence/tree/main/data">Data and provenance ↗</a></p></article>
+</div>
+</section>
+</div>
+</main>
+<footer><div class="wrap"><span>Modeled temperature estimates · <a href="https://open-meteo.com/en/docs/historical-weather-api">Open-Meteo</a> / <a href="https://doi.org/10.24381/cds.e2161bac">Copernicus ERA5-Land</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span><span>Map · Natural Earth / <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Mapzen Terrain</a></span></div></footer>
+</body></html>
