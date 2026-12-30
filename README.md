@@ -95,3 +95,5 @@ Open [localhost:8000](http://localhost:8000/). The static site also runs by open
 Weather data via [Open-Meteo](https://doi.org/10.5281/zenodo.7970649), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). ERA5-Land by Muñoz Sabater, J. (2019), [Copernicus Climate Change Service Climate Data Store](https://doi.org/10.24381/cds.e2161bac), ECMWF. Contains modified Copernicus Climate Change Service information. The study reformats the daily summaries, aggregates them and derives predictions. Neither the European Commission nor ECMWF is responsible for this use.
 
 Cartography uses [Natural Earth 1:10m](https://github.com/nvkelso/natural-earth-vector) country and lake geometry and [Mapzen Terrain Tiles on AWS](https://registry.opendata.aws/terrain-tiles/), accessed 30 December 2026. See [terrain data sources and attribution](https://github.com/tilezen/joerd/blob/master/docs/attribution.md).
+
+Global terrain credits include the U.S. Geological Survey (GMTED2010 and SRTM), NOAA (ETOPO1) and the European Union’s Copernicus programme (EU-DEM layers for European coverage).

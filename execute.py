@@ -1,10 +1,15 @@
 """Execute the notebook with the current Python interpreter."""
+import asyncio
 import os
 import tempfile
 from pathlib import Path
 import nbformat
 from nbclient import NotebookClient
 from ipykernel.kernelspec import write_kernel_spec
+
+# ZeroMQ needs add_reader on Windows. Avoid the auxiliary thread at shutdown.
+if os.name == 'nt':
+    asyncio.set_event_loop_policy(asyncio.WindowsSelectorEventLoopPolicy())
 
 path = Path(__file__).resolve().with_name('analysis.ipynb')
 os.chdir(path.parent)
